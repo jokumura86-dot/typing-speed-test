@@ -1,0 +1,12 @@
+.live-stats-container {
+    font-family: 'JetBrains Mono', 'Space Mono', monospace;
+    color: #CB429F;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+    box-sizing: border-box;
+    font-size: clamp(0.85rem, 1.2vw, 1rem);
+}
+

@@ -1,0 +1,31 @@
+.results-container {
+    font-family: 'JetBrains Mono', 'Space Mono', monospace;
+    margin-top: 2rem;
+}
+
+.results-subtitle, p {
+    color: #DAA89B;
+}
+
+h2, h3 {
+    color: #CB429F;
+}
+
+.results-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-card {
+    display: flex;
+    flex-direction: column;
+    border: .3rem solid #CB429F;
+    margin: 1rem;
+    width: 50%;
+    max-width: 100%;
+    border-radius: 10px;
+    justify-content: center;
+    padding: 1rem;
+}

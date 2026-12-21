@@ -1,0 +1,26 @@
+.restart-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.restart-button {
+    display: flex;
+    margin: 0;
+    padding: .4rem .8rem;
+    background-color: #2C0E37;
+    color: #DAA89B;
+    border: .2rem solid #CB429F;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'JetBrains Mono', 'Space Mono', monospace;
+}
+
+.restart-button:hover {
+    background-color: #CB429F;
+}
+
+.restart-button:active {
+    background-color: #DAA89B;
+    color: #2C0e37;
+}

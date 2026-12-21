@@ -1,0 +1,24 @@
+.timer-label {
+    color: #CB429F;
+    font-family: 'JetBrains Mono', 'Space Mono', monospace;
+}
+
+.timer-display {
+    color: #DAA89B;
+    font-family: 'JetBrains Mono', 'Space Mono', monospace;
+}
+
+.timer-container {
+    padding: 0;
+    margin: 0;
+}
+
+.test-controls {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
