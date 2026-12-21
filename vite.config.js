@@ -8,6 +8,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: '/typing-speed-test/'
 })
 
-base: '/typing-speed-test/'
