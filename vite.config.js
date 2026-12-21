@@ -9,3 +9,5 @@ export default defineConfig({
   },
   plugins: [react()],
 })
+
+base: '/typing-speed-test/'
